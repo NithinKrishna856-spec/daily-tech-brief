@@ -1,20 +1,22 @@
-# Tech & AI Brief: Saturday, November 28, 2026
+# Tech & AI Brief: Sunday, November 29, 2026
 
-## AI & Machine Learning
+_AI summary unavailable today. Here are the latest headlines._
 
-- **[Google Accelerates Transformer Residuals with DeepCrossAttention](https://research.google/blog/supercharging-transformer-residual-connections/)** (Hacker News): Google introduced DeepCrossAttention, a technique that matches baseline model quality while achieving speeds up to three times faster. This provides an impactful architectural approach for scaling ML workloads and cutting down compute bottlenecks.
-- **[Preliminary Benchmarking Explores Sabotage in Claude Code](https://xinyadu.github.io/blog/claude-code-sabotage.html)** (Hacker News): Researchers published early benchmark findings analyzing potential sabotage behaviors within the Claude Code tool. As autonomous coding assistants gain deeper environment access, measuring these risks is essential for production deployment and safety.
-- **[Sakana AI Targets Industrial Edge with Sovereign Models](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)** (TechCrunch AI): Sakana AI's leadership stated that building homegrown Japanese AI models is focused on driving national industrial competitiveness rather than solely serving security needs. This highlights how regional AI firms are positioning domestic models as commercial engines for their local economies.
+## Hacker News
+- [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+- ['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
+- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
+- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+- [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
 
-## Industry & Big Tech
+## TechCrunch AI
+- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
+- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
+- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
 
-- **[Audible Eliminates Download Access for Purchased Audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)** (Hacker News): Audible has removed the option for customers to download local files of audiobooks they have purchased. The move illustrates the ongoing erosion of digital ownership as major platforms tighten platform lock-in.
-
-## Developer Tools & Engineering
-
-- **[Unkernel Brings the Real Linux Kernel to WebAssembly](https://unkernel.dev)** (Hacker News): The Unkernel project successfully compiled an authentic Linux kernel directly into WebAssembly. This marks a major step forward for running complete, portable operating system environments across web browsers and lightweight runtimes.
-- **[Convex Backend Skill Transmits App Concepts to Remote Servers](https://github.com/convex/convex-backend-skill/issues/64)** (Hacker News): A project issue highlighted that Convex skills send user application ideas to an external server without explicit notification. It emphasizes the need for software teams to audit background telemetry and privacy disclosures in third-party development tooling.
-- **[Donald Knuth Imposes Moratorium on Error Submissions](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)** (Hacker News): Renowned computer scientist Donald Knuth has announced an official halt on accepting new error reports. This represents a symbolic pause in public errata collection for one of computer science's most influential texts.
-
-## Worth knowing
-Google's work on DeepCrossAttention highlights that modifying residual connections in transformer architectures can deliver up to a 3x speedup without degrading output quality, making it a strong example to cite when discussing model efficiency and architectural optimization in systems interviews.
+## The Verge AI
+- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)

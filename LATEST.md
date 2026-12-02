@@ -1,46 +1,38 @@
-# Tech & AI Brief: Tuesday, December 01, 2026
+# Tech & AI Brief: Wednesday, December 02, 2026
 
 _AI summary unavailable today. Here are the latest headlines._
 
 ## Hacker News
-- [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse)
-- [Micromorts – visualizing your chances of dying doing everyday activities](https://hugo0.com/micromorts)
-- [Advent of Code 2026](https://adventofcode.com/2026)
-- [Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/)
-- [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html)
-- [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)
-- [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/)
-- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/)
+- [NSA Advises Immediate Transition to Post-Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- [Objections to "AI"](https://eugenrochko.com/robots)
+- [Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this)
+- [The Bitter Lesson Ate Your AI Factory](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/)
+- [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/)
+- [TinyGo 0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
+- [OpenMono: The open-source mono font](https://openmono.com/)
+- [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
 
 ## TechCrunch AI
-- [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
-- [US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/)
-- [Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/)
-- [Huang defends China chip strategy, denies national security violations](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/)
-- [FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome](https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/)
-- [India leads Soket’s $27M round after VCs balked at its AI model ambitions](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/)
-- [AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst](https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/)
-- [OpenAI echoes Anthropic’s call to pace AI, minus the details](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)
+- [AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
+- [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
+- [Instagram cracks down on undisclosed realistic AI-generated content](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
+- [OpenAI rolls out Dots agent to ChatGPT Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
+- [AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
+- [Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture](https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/)
+- [Motional goes driverless in Las Vegas](https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/)
+- [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/)
 
 ## The Verge AI
+- [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)
+- [OpenAI just dropped the cost of Dots by $80 a month](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign)
+- [Google makes it easier to find your favorite websites in Search, Discover, and AI Mode](https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries)
+- [Will Congress hunt Jensen Huang for sport?](https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics)
+- [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)
+- [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)
+- [Google reportedly plans to ‘fundamentally shift’ Search with AI](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)
 - [Muse Charm launches this week, and it’s going on sale today](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date)
-- [Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’](https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress)
-- [Nvidia reveals AI servers designed for SpaceX satellites that will launch next year](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space)
-- [Valve cancels indie game showcase amid a deluge of AI slop](https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop)
-- [Anthropic says its AI hasn’t broken current encryption standards](https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world)
-- [The College Board says SAT test taker data was breached with help from AI](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach)
-- [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)
-- [Apple’s improving Siri AI responses through licensing deals with several news publishers](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc)
 
 ## MIT Technology Review
 - [Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)
 - [Securing the enterprise with AI detection and response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)
 - [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)
-- [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
-- [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)
-- [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
-- [Greater Zurich: A frontier lab for physical AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/)
-
-## Google AI Blog
-- [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/)
-- [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)

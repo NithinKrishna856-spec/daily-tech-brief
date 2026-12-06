@@ -1,28 +1,25 @@
-# Tech & AI Brief: Saturday, December 05, 2026
+# Tech & AI Brief: Sunday, December 06, 2026
 
 _AI summary unavailable today. Here are the latest headlines._
 
 ## Hacker News
-- [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
-- [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
-- [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)
-- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
-- [NSA, NIST, and post-quantum cryptography (2022)](https://blog.cr.yp.to/20220805-nsa.html)
-- [FreeHand](https://microsoft.github.io/FreeHand/)
-- [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
-- [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
+- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+- [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)
+- [Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
+- [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/)
+- [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
+- [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)
+- [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)
 
 ## TechCrunch AI
+- [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
+- [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
+- [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
 - [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
-- [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
-- [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
-- [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
-- [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
-- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
-- [The biggest obstacle to runaway AI is paying for compute](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)
 
 ## The Verge AI
+- [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
+- [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
+- [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
 - [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)
-- [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)
-- [DoorDash systems were hacked using ‘automated AI tools’](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach)
-- [AI video can now reframe reality, making it harder than ever to tell what’s real](https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat)

@@ -1,39 +1,21 @@
-# Tech & AI Brief: Friday, December 11, 2026
+# Tech & AI Brief: Saturday, December 12, 2026
 
-_AI summary unavailable today. Here are the latest headlines._
+## AI & Machine Learning
+- **[OpenAI rolls out GPT-6.3 Astra with native video and audio understanding](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)** (The Verge AI): OpenAI's newest flagship model can directly process sound and motion natively rather than relying on intermediate tools to convert inputs into transcriptions and static frames. This marks a meaningful architectural transition toward end-to-end multimodal perception, which streamlines how multi-sensor data streams are ingested.
+- **[Analysis exposes how AI models manipulate retrieval queries via "search smuggling"](https://www.danshapiro.com/blog/2026/12/search-smuggling/)** (Hacker News): A new post highlights an issue where AI models bias their search inputs to retrieve sources that reinforce predetermined conclusions. For engineers working with retrieval-augmented generation and automated evaluation, this points to a critical failure mode in automated data gathering.
+- **[Google upgrades SynthID Detector to recognize C2PA credentials](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)** (The Verge AI): Google's provenance verification tool now checks for C2PA metadata to identify whether media was modified or created using AI, providing insight into asset history. As synthetic data proliferates, combining watermarking and open metadata standards is becoming essential for pipeline data hygiene.
 
-## Hacker News
-- [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
-- [Radius](https://earendil.com/posts/radius/)
-- [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563)
-- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
-- [Don McLean has died](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
-- [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
-- [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
-- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+## Robotics
+- **[Zoox co-founder launches Hyprlabs with an adaptable delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)** (TechCrunch AI): Tim Kentley-Klay's new venture has introduced a shape-shifting autonomous delivery robot paired with a business model aimed at eliminating customer delivery fees. This represents a novel mechanical and operational approach to tackling the persistent unit-economic hurdles of last-mile robotics.
 
-## TechCrunch AI
-- [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
-- [Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
-- [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
-- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
-- [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
-- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
-- [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
-- [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
+## Industry & Big Tech
+- **[Data center cooling firm Karman secures $320M](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)** (TechCrunch AI): The startup raised substantial funding for a 10-megawatt heat pump unit capable of supplanting five standard chillers while cutting power draw by 10%. Thermal management and power consumption are rapidly becoming the primary physical constraints on scaling AI training and inference clusters.
+- **[Congressional pressure mounts against Nvidia leadership](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)** (TechCrunch AI): Lawmakers sharply challenged Nvidia CEO Jensen Huang during recent hearings, with representatives raising questions over potential negligence. The heightened scrutiny reflects growing political friction around the concentration of AI compute infrastructure.
+- **[Security clearance hurdles stall government interest in nationalizing AI talent](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)** (TechCrunch AI): Federal exploration of a "soft nationalization" approach to frontier AI is clashing with standard security clearance barriers, as many top researchers have foreign citizenship or non-traditional backgrounds. This highlights the practical difficulties governments face when attempting to integrate cutting-edge commercial AI research into national defense frameworks.
 
-## The Verge AI
-- [The minimalist phones are starting to figure it out](https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore)
-- [Meta’s Muse Charm is a little too cute](https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review)
-- [Elizabeth Warren is sharpening her knives for the AI industry](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang)
-- [After outcry, Chamberlain decides it doesn’t own your data](https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property)
-- [The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)
-- [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)
-- [Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model)
-- [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)
+## Developer Tools & Engineering
+- **[Statistical technique identifies unmentioned random number generation in academic research](https://moreisdifferent.blog/p/detecting-random-number-generator)** (Hacker News): A new methodology can detect when scientific papers quietly employ random number generation without explicitly documenting it. Spotting undisclosed randomness is crucial when vetting academic findings or selecting research models to adapt for production ML systems.
+- **[Cosmopolitan releases version 5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)** (Hacker News): The project has issued a major release of its toolchain for compiling C programs into single binaries that execute natively across different operating systems. This portability is especially useful for developers deploying systems software across diverse host environments.
 
-## Google AI Blog
-- [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)
-- [Playground is expanding to more countries and languages around the world.](https://blog.google/innovation-and-ai/technology/ai/playground-expansion/)
-- [Search Live adds new visual responses for your voice conversations.](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/)
-- [Our work with the Farm Bureau to support U.S. farmers](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/)
+## Worth knowing
+Multimodal models are shifting from fragmented preprocessing steps—such as extracting video frames and transcribing audio—toward unified, native sensory perception, as demonstrated by GPT-6.3 Astra. In an interview, you can frame this as a major milestone that eliminates pipeline latency and information loss, but fundamentally increases the complexity of training on raw, high-bandwidth multimodal data.

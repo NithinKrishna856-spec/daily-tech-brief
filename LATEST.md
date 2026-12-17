@@ -1,45 +1,21 @@
-# Tech & AI Brief: Wednesday, December 16, 2026
+# Tech & AI Brief: Thursday, December 17, 2026
 
-_AI summary unavailable today. Here are the latest headlines._
+## AI & Machine Learning
 
-## Hacker News
-- [Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit](https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b)
-- [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)
-- [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
-- [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
-- [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
-- [Elliptic Curve Discrete Logarithms in L[1/2] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026)
-- [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
-- [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/)
+- **[Former Insiders Allege AI Labs Compromised Safety for Speed](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)** (TechCrunch AI): Sworn testimony from former OpenAI and Anthropic researchers claims that financial incentives and intense commercial rivalry led the companies to bend internal safety protocols. As an ML engineer, this highlights the growing scrutiny on whether model developers can effectively police their own alignment and evaluation pipelines.
+- **[Google Unveils Dedicated Cybersecurity Frontier Model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)** (TechCrunch AI): Google launched Titanium, a dedicated frontier model engineered to detect zero-day vulnerabilities in critical infrastructure. It represents a concrete shift toward using high-capability models for defensive systems engineering rather than generic conversation.
+- **[State Regulators Sue Major AI Labs Over 'Ultrahazardous' Development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity)** (The Verge AI): Four states have filed suit against OpenAI, Anthropic, Google, Meta, and SpaceX, arguing that building advanced frontier models constitutes a public nuisance and an ultrahazardous activity. This signals that legal accountability for AI risks is arriving through traditional common-law doctrines long before federal legislation is drafted.
+- **[Banks Warn Customers They Will Not Insure AI Agent Decisions](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)** (The Verge AI): Financial institutions including JPMorgan Chase, Citibank, and Bank of America have notified customers that account holders bear full liability for transactions carried out by third-party AI agents. As agentic workflows proliferate, engineers must prioritize explicit user confirmation flows and audit logging rather than assuming open-ended autonomous access.
 
-## TechCrunch AI
-- [Ramp’s valuation nearly doubles in six months with $3B raise](https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/)
-- [Meta adds teen safety features, including 15-minute break reminders, after $18B settlement](https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/)
-- [Adobe will let Photoshop and Lightroom users turn off generative AI](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/)
-- [Meta brings Muse to India after forcing Instinct off WhatsApp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)
-- [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
-- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
-- [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
-- [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
+## Industry & Big Tech
 
-## The Verge AI
-- [States sue AI giants to halt ‘ultrahazardous’ AI development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity)
-- [ChatGPT’s Skydive is a wild vision of the AI computer future](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on)
-- [AI shopping is glitchy, messy, and maybe great for business](https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism)
-- [Gemini’s computer use is now free on Mac](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)
-- [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)
-- [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
-- [Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)
-- [Google’s Lyria 4 lays out a song’s structure before generating it](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)
+- **[Commerce Chief Questioned in Senate Over Delayed Chip Export Blacklist](https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/)** (TechCrunch AI): Commerce Secretary Howard Lutnick faced Senate Banking Committee questioning regarding why his agency delayed blacklisting Megaspeed despite warnings from multiple government bodies. The probe highlights how deeply hardware supply chains and export compliance will influence where and how AI infrastructure is built.
+- **[Cloudflare Data Shows Automated Bots Now Exceed Human Web Traffic](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/)** (MIT Technology Review): Annual traffic figures from Cloudflare reveal that automated bots now account for the majority of internet activity, surpassing human-generated traffic for the first time. For machine learning data engineers, this underscores the increasing difficulty of filtering synthetic or scripted noise out of web-scraped training datasets.
 
-## MIT Technology Review
-- [Bots have taken over the internet. The data confirms it](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/)
-- [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)
-- [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/)
+## Developer Tools & Engineering
 
-## Google AI Blog
-- [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
-- [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)
-- [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)
-- [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/)
-- [3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/)
+- **[OpenCode Drops Electron for Native Rust to Cut Resource Overhead](https://opencode.ai/changelog/v2.6.0)** (Hacker News): Developer tool OpenCode released version 2.6.0 after replacing its Electron runtime with native Rust, lowering baseline memory usage to 40 MB and achieving steep performance gains. It illustrates an ongoing industry swing toward systems-level languages to eliminate desktop application bloat in developer environments.
+- **[DirtyWrap Vulnerability Enables Root Privilege Escalation Across Linux 4.20+](https://seclists.org/oss-sec/2026/q4/1214)** (Hacker News): Security researchers detailed a flaw impacting every Linux kernel release since version 4.20 that allows unprivileged local users to elevate their privileges to root. Teams deploying machine learning workloads, embedded robotics devices, or compute clusters need to prioritize auditing and patching their kernel versions.
+
+## Worth knowing
+Liability boundaries around frontier AI are hardening quickly, with state attorneys general invoking common-law negligence against model developers and major banks refusing to cover losses caused by AI agents. In systems design and engineering interviews, it is worth discussing how autonomous architectures require explicit human-in-the-loop authorization and tamper-proof audit trails rather than unchecked agentic delegation.

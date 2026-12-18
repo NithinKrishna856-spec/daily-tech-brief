@@ -1,21 +1,37 @@
-# Tech & AI Brief: Thursday, December 17, 2026
+# Tech & AI Brief: Friday, December 18, 2026
 
-## AI & Machine Learning
+_AI summary unavailable today. Here are the latest headlines._
 
-- **[Former Insiders Allege AI Labs Compromised Safety for Speed](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)** (TechCrunch AI): Sworn testimony from former OpenAI and Anthropic researchers claims that financial incentives and intense commercial rivalry led the companies to bend internal safety protocols. As an ML engineer, this highlights the growing scrutiny on whether model developers can effectively police their own alignment and evaluation pipelines.
-- **[Google Unveils Dedicated Cybersecurity Frontier Model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)** (TechCrunch AI): Google launched Titanium, a dedicated frontier model engineered to detect zero-day vulnerabilities in critical infrastructure. It represents a concrete shift toward using high-capability models for defensive systems engineering rather than generic conversation.
-- **[State Regulators Sue Major AI Labs Over 'Ultrahazardous' Development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity)** (The Verge AI): Four states have filed suit against OpenAI, Anthropic, Google, Meta, and SpaceX, arguing that building advanced frontier models constitutes a public nuisance and an ultrahazardous activity. This signals that legal accountability for AI risks is arriving through traditional common-law doctrines long before federal legislation is drafted.
-- **[Banks Warn Customers They Will Not Insure AI Agent Decisions](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)** (The Verge AI): Financial institutions including JPMorgan Chase, Citibank, and Bank of America have notified customers that account holders bear full liability for transactions carried out by third-party AI agents. As agentic workflows proliferate, engineers must prioritize explicit user confirmation flows and audit logging rather than assuming open-ended autonomous access.
+## Hacker News
+- [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
+- [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
+- [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
+- [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
+- [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
+- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
 
-## Industry & Big Tech
+## TechCrunch AI
+- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
+- [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+- [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
+- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
+- [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
+- [Lutnick stands by embattled Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/)
+- [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/)
+- [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
 
-- **[Commerce Chief Questioned in Senate Over Delayed Chip Export Blacklist](https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/)** (TechCrunch AI): Commerce Secretary Howard Lutnick faced Senate Banking Committee questioning regarding why his agency delayed blacklisting Megaspeed despite warnings from multiple government bodies. The probe highlights how deeply hardware supply chains and export compliance will influence where and how AI infrastructure is built.
-- **[Cloudflare Data Shows Automated Bots Now Exceed Human Web Traffic](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/)** (MIT Technology Review): Annual traffic figures from Cloudflare reveal that automated bots now account for the majority of internet activity, surpassing human-generated traffic for the first time. For machine learning data engineers, this underscores the increasing difficulty of filtering synthetic or scripted noise out of web-scraped training datasets.
+## The Verge AI
+- [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)
+- [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)
+- [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)
+- [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
+- [You can use Claude to dictate text in other apps and websites now](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation)
+- [Signal’s Meredith Whittaker warns AI could end private messaging within two years](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption)
+- [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)
 
-## Developer Tools & Engineering
-
-- **[OpenCode Drops Electron for Native Rust to Cut Resource Overhead](https://opencode.ai/changelog/v2.6.0)** (Hacker News): Developer tool OpenCode released version 2.6.0 after replacing its Electron runtime with native Rust, lowering baseline memory usage to 40 MB and achieving steep performance gains. It illustrates an ongoing industry swing toward systems-level languages to eliminate desktop application bloat in developer environments.
-- **[DirtyWrap Vulnerability Enables Root Privilege Escalation Across Linux 4.20+](https://seclists.org/oss-sec/2026/q4/1214)** (Hacker News): Security researchers detailed a flaw impacting every Linux kernel release since version 4.20 that allows unprivileged local users to elevate their privileges to root. Teams deploying machine learning workloads, embedded robotics devices, or compute clusters need to prioritize auditing and patching their kernel versions.
-
-## Worth knowing
-Liability boundaries around frontier AI are hardening quickly, with state attorneys general invoking common-law negligence against model developers and major banks refusing to cover losses caused by AI agents. In systems design and engineering interviews, it is worth discussing how autonomous architectures require explicit human-in-the-loop authorization and tamper-proof audit trails rather than unchecked agentic delegation.
+## Google AI Blog
+- [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
+- [Try the new Google Finance app on iOS for real-time market data and instant insights.](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)
+- [What artists taught us about creative tools in 2026](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/)

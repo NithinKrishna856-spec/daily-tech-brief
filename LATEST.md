@@ -1,30 +1,20 @@
-# Tech & AI Brief: Saturday, December 19, 2026
+# Tech & AI Brief: Sunday, December 20, 2026
 
-_AI summary unavailable today. Here are the latest headlines._
+## AI & Machine Learning
 
-## Hacker News
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
-- [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
-- [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
-- [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
-- [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
-- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
-- [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
-- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+- **[OpenAI Claims Solution to Millennium Prize Mathematics Problem](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)** (The Verge AI): OpenAI stated it has resolved a famous, decades-old Millennium Prize math problem, signaling rapid advances in automated high-level reasoning. This matters as foundation models push beyond text generation into verifiable formal science and complex problem-solving.
+- **[Overly Strict Safety Guardrails in Opus 5.5 Block Biology Research](https://news.ycombinator.com/item?id=50968353)** (Hacker News): A biomedical researcher reported that Claude Opus 5.5 consistently refuses to generate or analyze code related to biology. This highlights the growing challenge ML engineers face when blunt alignment filters inadvertently hinder legitimate scientific computing.
 
-## TechCrunch AI
-- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
-- [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
-- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
-- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
+## Industry & Big Tech
 
-## The Verge AI
-- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)
-- [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)
-- [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026)
-- [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
-- [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
-- [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)
+- **[FAA Whistleblower Warns Hasty AI Integration Disrupts Air Traffic Control](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)** (TechCrunch AI): An air traffic controller revealed that the rushed deployment of an AI system called SMART has left controllers confused and frustrated. It serves as a reminder of the operational risks and user-experience pitfalls when deploying automated tools into mission-critical infrastructure.
+- **[Anthropic Faces Pushback Over Restrictive AI Research Policies](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)** (TechCrunch AI): Questions have surfaced regarding whether Anthropic’s constraints on research sharing are genuinely driven by safety concerns or designed to hinder industry rivals. The controversy underscores the fine line tech companies walk between risk mitigation and anti-competitive practices.
 
-## Google AI Blog
-- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)
+## Developer Tools & Engineering
+
+- **[TypeScript Adds Content Mapper API](https://colinhacks.com/essays/typescript-content-mappers)** (Hacker News): TypeScript has introduced a new Content Mapper API, bringing notable architectural changes for developers working with data mapping. Keeping up with these core language updates helps software engineers write more maintainable data-handling pipelines.
+- **[Strategies Emerge to Mitigate High Claude API Costs](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)** (Hacker News): Developers are sharing approaches to circumvent paying full API rates for Anthropic's Claude models. Managing token expenses and optimizing API consumption is a crucial practical skill for engineers deploying generative AI at scale.
+- **[New Tool Allows Web Admins to Block Anthropic Scrapers](https://github.com/LEXUGE/robotic)** (Hacker News): An open-source project provides mechanisms for websites to prevent web traffic and data scraping originating from Anthropic. This reflects continuing friction around model training data ingestion and the growing push for web provenance controls.
+
+## Worth knowing
+OpenAI's claim of solving a Millennium Prize math problem showcases how rapidly AI is advancing into rigorous logical reasoning, but real-world deployments—such as the FAA's troubled AI rollout and overly restrictive safety filters in biology research—demonstrate that operational alignment remains a major engineering challenge.

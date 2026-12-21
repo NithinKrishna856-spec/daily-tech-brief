@@ -1,20 +1,30 @@
-# Tech & AI Brief: Sunday, December 20, 2026
+# Tech & AI Brief: Monday, December 21, 2026
 
-## AI & Machine Learning
+_AI summary unavailable today. Here are the latest headlines._
 
-- **[OpenAI Claims Solution to Millennium Prize Mathematics Problem](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)** (The Verge AI): OpenAI stated it has resolved a famous, decades-old Millennium Prize math problem, signaling rapid advances in automated high-level reasoning. This matters as foundation models push beyond text generation into verifiable formal science and complex problem-solving.
-- **[Overly Strict Safety Guardrails in Opus 5.5 Block Biology Research](https://news.ycombinator.com/item?id=50968353)** (Hacker News): A biomedical researcher reported that Claude Opus 5.5 consistently refuses to generate or analyze code related to biology. This highlights the growing challenge ML engineers face when blunt alignment filters inadvertently hinder legitimate scientific computing.
+## Hacker News
+- [Anthropic Wants to End Humanity's Good Fortunes](https://simmsreeve.com/blog/lucky/)
+- [OpenAI Voyager announced](https://openai.com/index/voyager/)
+- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
+- [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
+- [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)
+- [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
+- [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739)
+- [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
 
-## Industry & Big Tech
+## TechCrunch AI
+- [OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)
+- [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)
+- [OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+- [In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)
+- [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
+- [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+- [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
+- [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
 
-- **[FAA Whistleblower Warns Hasty AI Integration Disrupts Air Traffic Control](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)** (TechCrunch AI): An air traffic controller revealed that the rushed deployment of an AI system called SMART has left controllers confused and frustrated. It serves as a reminder of the operational risks and user-experience pitfalls when deploying automated tools into mission-critical infrastructure.
-- **[Anthropic Faces Pushback Over Restrictive AI Research Policies](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)** (TechCrunch AI): Questions have surfaced regarding whether Anthropic’s constraints on research sharing are genuinely driven by safety concerns or designed to hinder industry rivals. The controversy underscores the fine line tech companies walk between risk mitigation and anti-competitive practices.
-
-## Developer Tools & Engineering
-
-- **[TypeScript Adds Content Mapper API](https://colinhacks.com/essays/typescript-content-mappers)** (Hacker News): TypeScript has introduced a new Content Mapper API, bringing notable architectural changes for developers working with data mapping. Keeping up with these core language updates helps software engineers write more maintainable data-handling pipelines.
-- **[Strategies Emerge to Mitigate High Claude API Costs](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)** (Hacker News): Developers are sharing approaches to circumvent paying full API rates for Anthropic's Claude models. Managing token expenses and optimizing API consumption is a crucial practical skill for engineers deploying generative AI at scale.
-- **[New Tool Allows Web Admins to Block Anthropic Scrapers](https://github.com/LEXUGE/robotic)** (Hacker News): An open-source project provides mechanisms for websites to prevent web traffic and data scraping originating from Anthropic. This reflects continuing friction around model training data ingestion and the growing push for web provenance controls.
-
-## Worth knowing
-OpenAI's claim of solving a Millennium Prize math problem showcases how rapidly AI is advancing into rigorous logical reasoning, but real-world deployments—such as the FAA's troubled AI rollout and overly restrictive safety filters in biology research—demonstrate that operational alignment remains a major engineering challenge.
+## The Verge AI
+- [Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)
+- [Instinct is the first AI agent given access to Amazon listings](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration)
+- [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know)
+- [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
+- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)

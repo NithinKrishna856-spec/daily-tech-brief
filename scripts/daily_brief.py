@@ -13,6 +13,7 @@ import calendar
 import os
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -36,6 +37,12 @@ FEEDS = {
 }
 
 DEFAULT_MODEL = "gemini-3.8-flash"
+
+# Tried in order when the main model is overloaded or unavailable.
+BACKUP_MODELS = ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+RETRY_WAITS = [30, 60, 120]    # seconds to wait between rounds of attempts
+REQUEST_TIMEOUT = 180          # seconds allowed for one request
+MAX_TOTAL_SECONDS = 15 * 60    # start no new attempt after this long
 
 PROMPT = """You are writing a short daily tech and AI brief for a new-grad \
 software engineer who works with robotics and machine learning data and wants \
@@ -128,6 +135,39 @@ def fetch_items():
     return items[:MAX_ITEMS]
 
 
+def generate_with_retries(client, models, prompt):
+    """Try each model in turn, then wait and go round again if all are busy."""
+    models = list(models)
+    start = time.monotonic()
+
+    for wait in [0, *RETRY_WAITS]:
+        if not models or time.monotonic() - start + wait > MAX_TOTAL_SECONDS:
+            break
+        if wait:
+            print(f"All models busy, retrying in {wait}s", file=sys.stderr)
+            time.sleep(wait)
+
+        for model in list(models):
+            if time.monotonic() - start > MAX_TOTAL_SECONDS:
+                break
+            try:
+                response = client.models.generate_content(model=model, contents=prompt)
+                text = (response.text or "").strip()
+                if text:
+                    print(f"Summarized with {model}", file=sys.stderr)
+                    return text
+                print(f"warning: {model} returned no text", file=sys.stderr)
+            except Exception as exc:
+                print(f"warning: {model} failed: {exc}", file=sys.stderr)
+                # 429 (rate limit) and 5xx (overload) can clear up; other 4xx
+                # errors, such as a retired model or a bad key, will not.
+                code = getattr(exc, "code", None)
+                if isinstance(code, int) and 400 <= code < 500 and code not in (408, 429):
+                    models.remove(model)
+
+    return ""
+
+
 def summarize_with_gemini(items):
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
@@ -135,19 +175,23 @@ def summarize_with_gemini(items):
         return None
 
     from google import genai
+    from google.genai import types
 
-    model = os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL
+    main_model = os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL
     stories = "\n".join(
         f"[{i}] ({item['source']}) {item['title']} | {item['summary']} | {item['link']}"
         for i, item in enumerate(items, 1)
     )
 
-    client = genai.Client(api_key=api_key)
-    response = client.models.generate_content(
-        model=model,
-        contents=PROMPT.format(stories=stories),
+    client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(
+            timeout=REQUEST_TIMEOUT * 1000,
+            retry_options=types.HttpRetryOptions(attempts=1),  # we retry below
+        ),
     )
-    text = (response.text or "").strip()
+    models = list(dict.fromkeys([main_model, *BACKUP_MODELS]))
+    text = generate_with_retries(client, models, PROMPT.format(stories=stories))
 
     # Remove a ```markdown fence if the model wrapped its answer in one.
     text = re.sub(r"^```(?:markdown|md)?\s*\n", "", text)
@@ -180,6 +224,9 @@ def main():
         except Exception as exc:
             print(f"warning: Gemini failed: {exc}", file=sys.stderr)
     if not body:
+        if items:
+            # "::warning::" makes this show up on the run page in GitHub Actions.
+            print("::warning::No AI summary today, wrote plain headlines instead")
         body = headline_fallback(items)
 
     markdown = (

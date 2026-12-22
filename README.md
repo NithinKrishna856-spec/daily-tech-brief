@@ -12,7 +12,7 @@ An automated daily briefing on the most important stories in AI, robotics, and t
 3. Gemini picks the 6 to 10 most significant stories, groups them by topic (AI & ML, Robotics, Industry, Developer Tools), and writes a short summary of each with a link to the source.
 4. The brief is saved to `briefs/YYYY/MM/YYYY-MM-DD.md` and `LATEST.md`, then committed.
 
-If Gemini is unavailable, the script falls back to a plain list of headlines, so the daily brief is never empty.
+If the main Gemini model is overloaded, the script tries backup models and retries for up to about 15 minutes. If they all fail, it falls back to a plain list of headlines, so the daily brief is never empty.
 
 ## Why I built it
 

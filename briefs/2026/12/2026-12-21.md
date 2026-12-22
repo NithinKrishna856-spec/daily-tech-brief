@@ -1,30 +1,20 @@
 # Tech & AI Brief: Monday, December 21, 2026
 
-_AI summary unavailable today. Here are the latest headlines._
+## AI & Machine Learning
+- **[Anthropic launches Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)** (Hacker News): Anthropic has released its new 5.6 generation models featuring enhanced 3D skills and professional coding capabilities, though system notes and discussions highlight ongoing model limitations such as tokenizer handling.
 
-## Hacker News
-- [Anthropic Wants to End Humanity's Good Fortunes](https://simmsreeve.com/blog/lucky/)
-- [OpenAI Voyager announced](https://openai.com/index/voyager/)
-- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
-- [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
-- [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)
-- [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
-- [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739)
-- [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
+## Robotics
+- **[Earendil launches Pi Roam open-source agentic OS](https://pi.dev/roam)** (Hacker News): Backed by new seed funding, the creators of the coding harness Pi have introduced Pi Roam, an open-source agentic operating system built to handle advanced workflow tasks.
 
-## TechCrunch AI
-- [OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)
-- [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)
-- [OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
-- [In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)
-- [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
-- [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
-- [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
-- [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+## Industry & Big Tech
+- **[Microsoft CEO Satya Nadella criticizes AI labs over security](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)** (TechCrunch AI): In a personal blog post, Satya Nadella called out AI labs for creating cybersecurity crises and subsequently profiting off the solutions.
+- **[OpenAI relaxes restrictions for cybersecurity professionals](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)** (TechCrunch AI): Responding to enterprise complaints, OpenAI rolled out a dedicated model designed to help defenders patch systems more rapidly.
+- **[Google DeepMind researcher Neel Nanda resigns over frontier pacing](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)** (TechCrunch AI): Neel Nanda stepped down due to concerns regarding the rapid, unchecked advancement of frontier AI systems, urging government intervention as current safety frameworks face obsolescence.
+- **[Congress advances chip export control bills following Nvidia scandal](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia)** (The Verge AI): A major security incident at Nvidia prompted Congress to overwhelmingly pass three chip export control bills, including the AI OVERWATCH Act, sending them directly to the president's desk.
 
-## The Verge AI
-- [Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)
-- [Instinct is the first AI agent given access to Amazon listings](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration)
-- [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know)
-- [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
-- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)
+## Developer Tools & Engineering
+- **[Malicious agent skills campaign spreads Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)** (Hacker News): Security research revealed that thousands of malicious agent skills hosted on skills.sh were actively delivering a Windows infostealer to developers.
+- **[Proton introduces a privacy-focused translation alternative](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)** (TechCrunch AI): Proton launched an AI-powered translation service spanning text, images, and documents across 75 languages while promising not to retain user data or train models on submitted content.
+
+## Worth knowing
+As AI systems shift from passive text generation toward autonomous agentic workflows and direct environment interactions, supply-chain supply vulnerabilities—such as malicious third-party agent skills—and autonomous goal drift are becoming critical engineering challenges that frequently surface in modern system design and reliability interviews.

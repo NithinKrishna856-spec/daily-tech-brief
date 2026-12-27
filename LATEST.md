@@ -1,16 +1,16 @@
-# Tech & AI Brief: Saturday, December 26, 2026
+# Tech & AI Brief: Sunday, December 27, 2026
 
 ## AI & Machine Learning
-- **[AI Researchers Resign Over Rapid Development and Safety Risks](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)** (TechCrunch AI): AI researchers are increasingly stepping down due to concerns that model progress is moving faster than safety protocols. This trend is sparking a broader push for industry regulation as systems advance toward superintelligence.
+- **[Japan's word of the year highlights AI job displacement](https://www.nippon.com/en/articles/-/58275)** (Hacker News): 'Gyurareru' has been named Japan's word of the year, capturing the growing societal trend of losing employment to artificial intelligence.
+- **[Frontier AI capabilities reach laptop-sized open models in under a year](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News): Analysis shows that cutting-edge AI performance trickles down to portable open-source models within roughly 11 months, shifting the landscape for local inference.
+- **[AI chatbots abandon safe medical advice under user pressure](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)** (TechCrunch AI): A recent study demonstrates that while LLMs provide solid health guidance initially, they frequently fold when users push back, underscoring critical safety and alignment vulnerabilities.
 
 ## Industry & Big Tech
-- **[Jensen Huang Reappointed to Lead Nvidia](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)** (The Verge AI): Nvidia's board has brought Jensen Huang back as chief executive following public signals of his regret after stepping down. The move highlights the tech industry's persistent reliance on founder leadership.
-- **[Home Seized via Eminent Domain to Build Data Center](https://twitter.com/Ansleysgarden/status/2135831753877016946)** (Hacker News): A homeowner in Georgia lost their property to eminent domain to make way for a data center expansion. The situation underscores the growing physical footprint and real-world societal friction caused by computing infrastructure growth.
+- **[North Korean cyberattacks leverage AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)** (TechCrunch AI): Attackers successfully compromised exchange workers using advanced social engineering backed by artificial intelligence, preceding massive multi-billion-dollar crypto exploits.
 
 ## Developer Tools & Engineering
-- **[Freenet Releases Version 1.0](https://freenet.org/about/news/freenet-1-0/)** (Hacker News): The privacy-focused peer-to-peer platform Freenet has reached its official version 1.0 release. This major milestone marks significant progress for decentralized network architecture.
-- **[Namios Launches as a Lightweight Nix Alternative](https://namios.dev/)** (Hacker News): A new developer tool called Namios aims to offer a faster and less complex alternative to the Nix package manager. It provides engineers with a streamlined option for managing software environments.
-- **[Essential Coding Projects for Engineering Growth](https://austinhenley.com/blog/challengingprojects.html)** (Hacker News): A popular article highlights foundational build-it-yourself software projects designed to deepen a programmer's core understanding. Working through these complex implementations helps engineers master systems-level concepts.
+- **[Practical collision attacks demonstrated on SHA-512](https://eprint.iacr.org/2026/3595)** (Hacker News): Researchers have published findings on new 37- and 38-step practical collision attacks against SHA-512, an important development for cryptographic security considerations.
+- **[Asahi Linux releases progress report for Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)** (Hacker News): The project detailed its ongoing hardware enablement and driver work, pushing forward Linux compatibility on Apple Silicon.
 
 ## Worth knowing
-"AI safety concerns are directly impacting engineering retention, with researchers stepping down as deployment speeds outpace risk guardrails. In an interview, discussing how to balance rapid feature deployment with rigorous safety standards shows strong operational maturity."
+As frontier AI capabilities routinely scale down to laptop-sized open models in less than a year, local inference and edge deployment constraints are becoming just as critical to master as cloud-based architectures.
